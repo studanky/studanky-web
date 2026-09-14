@@ -31,8 +31,8 @@ implementation details that are clear from the code should stay in the code.
 
 ## Requirements
 
-- Node.js `>=20.19.0`
-- pnpm 11, pinned by the `packageManager` field in `package.json`
+- Node.js `>=24.0.0` (see `.nvmrc`)
+- pnpm 12, pinned by the `packageManager` field in `package.json`
 - Corepack, recommended for activating the pinned pnpm version
 
 ## Local development

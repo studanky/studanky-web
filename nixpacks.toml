@@ -6,12 +6,12 @@ NODE_ENV = "production"
 NPM_CONFIG_PRODUCTION = "false"
 
 [phases.setup]
-nixPkgs = ["nodejs_22"]
+nixPkgs = ["nodejs_24"]
 
 [phases.install]
 cmds = [
   "corepack enable",
-  "corepack prepare pnpm@11.11.0 --activate",
+  "corepack prepare pnpm@12.4.1 --activate",
   "pnpm install --frozen-lockfile",
 ]
 cacheDirectories = ["/root/.local/share/pnpm/store"]

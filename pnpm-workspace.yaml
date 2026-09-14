@@ -6,3 +6,9 @@
 allowBuilds:
   sharp: true # native libvips bindings; used by next/image optimization
   unrs-resolver: true # native resolver used by ESLint import resolution
+
+# Added by `next upgrade`: keep every transitive @types/react* on the same
+# release as the installed React so JSX types do not diverge.
+overrides:
+  "@types/react": 19.3.0
+  "@types/react-dom": 19.3.0

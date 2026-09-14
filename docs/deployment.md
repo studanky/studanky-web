@@ -9,7 +9,7 @@ release.
 
 `next.config.ts` enables `output: "standalone"`. `nixpacks.toml`:
 
-1. installs Node.js 22;
+1. installs Node.js 24;
 2. activates the pnpm version pinned in `package.json` through Corepack;
 3. installs dependencies with the frozen lockfile;
 4. runs `pnpm build`;
